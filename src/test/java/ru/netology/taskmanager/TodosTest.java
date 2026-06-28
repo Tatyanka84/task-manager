@@ -49,19 +49,19 @@ public class TodosTest {
 
     @Test
     public void shouldSearchByMultipleTasks() {
- SimpleTask simpleTask = new SimpleTask(5, "Позвонить родителям");
- Epic epic = new Epic(55, new String[]{"Молоко", "Яйца", "Хлеб"});
- Meeting meeting = new Meeting(555, "Выкатка 3й версии приложения", "Приложение НетоБанка", "Во вторник после обеда");
+        SimpleTask simpleTask = new SimpleTask(5, "Позвонить родителям");
+        Epic epic = new Epic(55, new String[]{"Молоко", "Яйца", "Хлеб"});
+        Meeting meeting = new Meeting(555, "Выкатка 3й версии приложения", "Приложение НетоБанка", "Во вторник после обеда");
 
- Todos todos = new Todos();
- todos.add(simpleTask);
- todos.add(epic);
- todos.add(meeting);
+        Todos todos = new Todos();
+        todos.add(simpleTask);
+        todos.add(epic);
+        todos.add(meeting);
 
- Task[] expected = {meeting};
- Task[] actual = todos.search("НетоБанка");
+        Task[] expected = {meeting};
+        Task[] actual = todos.search("НетоБанка");
 
- Assertions.assertArrayEquals(expected, actual);
+        Assertions.assertArrayEquals(expected, actual);
     }
 
 
